@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WON4ZY | Developer Center</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>WON4ZY<span>.</span></h1>
+    <p>DEVELOPER CENTER</p>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="tag">WELCOME TO WON4ZY</p>
+      <h2>Build Something<br><span>Extraordinary.</span></h2>
+      <p>Programlama dünyasını keşfet. Kodları ara, öğren ve geliştir.</p>
+      <input id="search" type="search" placeholder="Kod veya programlama dili ara...">
+    </section>
+
+    <section>
+      <h2>PROGRAMMING LANGUAGES</h2>
+      <div class="grid">
+        <article>HTML <small>Web structure</small></article>
+        <article>CSS <small>Web design</small></article>
+        <article>JavaScript <small>Web interaction</small></article>
+        <article>Python <small>Programming</small></article>
+        <article>Java <small>Application development</small></article>
+        <article>C++ <small>Software development</small></article>
+      </div>
+    </section>
+
+    <section>
+      <h2>CODE EXAMPLES</h2>
+      <div class="code-card">
+        <h3>HTML Starter</h3>
+        <pre><code>&lt;h1&gt;Hello World!&lt;/h1&gt;</code></pre>
+      </div>
+      <div class="code-card">
+        <h3>JavaScript Example</h3>
+        <pre><code>console.log("Hello WON4ZY");</code></pre>
+      </div>
+      <div class="code-card">
+        <h3>Python Example</h3>
+        <pre><code>print("Hello WON4ZY")</code></pre>
+      </div>
+    </section>
+  </main>
+
+  <footer>© 2026 WON4ZY — DEVELOPER CENTER</footer>
+  <script src="script.js"></script>
+</body>
+</html>
